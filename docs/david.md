@@ -57,3 +57,8 @@ CALL sp_get_all_relations('librairie');
 
 
 Le bon réflexe maintenant : ne rien modifier tout de suite. On relance, on vérifie que la base est là, puis on refait un mini état des lieux.
+
+
+
+
+docker compose down -v
